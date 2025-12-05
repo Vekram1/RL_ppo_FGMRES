@@ -1,0 +1,127 @@
+\begin{thebibliography}{24}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Bachelier(1900)]{bachelier1900theorie}
+Louis Bachelier.
+\newblock Th{\'e}orie de la sp{\'e}culation.
+\newblock In \emph{Annales scientifiques de l'{\'E}cole normale sup{\'e}rieure}, volume~17, pp.\  21--86, 1900.
+
+\bibitem[Bajeux-Besnainou et~al.(2012)Bajeux-Besnainou, Bandara, and Bura]{bajeux2012krylov}
+Isabelle Bajeux-Besnainou, Wachindra Bandara, and Efstathia Bura.
+\newblock A krylov subspace approach to large portfolio optimization.
+\newblock \emph{Journal of Economic Dynamics and Control}, 36\penalty0 (11):\penalty0 1688--1699, 2012.
+
+\bibitem[BALDINA()]{baldinaiterative}
+ANDREA BALDINA.
+\newblock Iterative methods for option pricing in merton's jump diffusion model.
+
+\bibitem[Benzi(2002)]{benzi2002preconditioning}
+Michele Benzi.
+\newblock Preconditioning techniques for large linear systems: A survey.
+\newblock \emph{Journal of Computational Physics}, 182:\penalty0 418--477, 2002.
+
+\bibitem[Black \& Scholes(1973)Black and Scholes]{black1973pricing}
+Fischer Black and Myron Scholes.
+\newblock The pricing of options and corporate liabilities.
+\newblock \emph{Journal of political economy}, 81\penalty0 (3):\penalty0 637--654, 1973.
+
+\bibitem[Chen(2024)]{chen2024graph}
+Jie Chen.
+\newblock Graph neural preconditioners for iterative solutions of sparse linear systems.
+\newblock \emph{arXiv preprint arXiv:2406.00809}, 2024.
+
+\bibitem[Chen(2017)]{chen2017numerical}
+Yuwei Chen.
+\newblock Numerical methods for pricing multi-asset options.
+\newblock \emph{University of Toronto, Toronto}, pp.\  1--75, 2017.
+
+\bibitem[Davis \& Hu(2011)Davis and Hu]{davis2011university}
+Timothy~A Davis and Yifan Hu.
+\newblock The university of florida sparse matrix collection.
+\newblock \emph{ACM Transactions on Mathematical Software (TOMS)}, 38\penalty0 (1):\penalty0 1--25, 2011.
+
+\bibitem[Gaikwad \& Toke(2009)Gaikwad and Toke]{gaikwad2009gpu}
+Abhijeet Gaikwad and Ioane~Muni Toke.
+\newblock Gpu based sparse grid technique for solving multidimensional options pricing pdes.
+\newblock In \emph{Proceedings of the 2nd workshop on high performance computational finance}, pp.\  1--9, 2009.
+
+\bibitem[Gilli et~al.(2019)Gilli, Maringer, and Schumann]{gilli2019numerical}
+Manfred Gilli, Dietmar Maringer, and Enrico Schumann.
+\newblock \emph{Numerical methods and optimization in finance}.
+\newblock Academic Press, 2019.
+
+\bibitem[Greenbaum et~al.(1996)Greenbaum, Pt{\'a}k, and Strako{\v{s}}]{greenbaum1996any}
+Anne Greenbaum, Vlastimil Pt{\'a}k, and Zdenv e˘~k Strako{\v{s}}.
+\newblock Any nonincreasing convergence curve is possible for gmres.
+\newblock \emph{SIAM Journal on Matrix Analysis and Applications}, 17\penalty0 (3):\penalty0 465--469, 1996.
+
+\bibitem[Gulliksson \& Mazur(2020)Gulliksson and Mazur]{gulliksson2020iterative}
+M{\aa}rten Gulliksson and Stepan Mazur.
+\newblock An iterative approach to ill-conditioned optimal portfolio selection.
+\newblock \emph{Computational Economics}, 56\penalty0 (4):\penalty0 773--794, 2020.
+
+\bibitem[Han et~al.(2018)Han, Li, and E]{han2018machine}
+Y.~Han, X.~Li, and W.~E.
+\newblock A machine learning framework for solving high-dimensional mean field game and mean field control problems.
+\newblock \emph{Proceedings of the National Academy of Sciences}, 115:\penalty0 12757--12762, 2018.
+
+\bibitem[Ikonen \& Toivanen(2008)Ikonen and Toivanen]{ikonen2008efficient}
+Samuli Ikonen and Jari Toivanen.
+\newblock Efficient numerical methods for pricing american options under stochastic volatility.
+\newblock \emph{Numerical Methods for Partial Differential Equations: An International Journal}, 24\penalty0 (1):\penalty0 104--126, 2008.
+
+\bibitem[Korn \& Korn(2001)Korn and Korn]{korn2001option}
+Ralf Korn and Elke Korn.
+\newblock \emph{Option pricing and portfolio optimization: modern methods of financial mathematics}, volume~31.
+\newblock American Mathematical Soc., 2001.
+
+\bibitem[Kovalov et~al.(2007)Kovalov, Linetsky, and Marcozzi]{kovalov2007pricing}
+Pavlo Kovalov, Vadim Linetsky, and Michael Marcozzi.
+\newblock Pricing multi-asset american options: A finite element method-of-lines with smooth penalty.
+\newblock \emph{Journal of Scientific Computing}, 33\penalty0 (3):\penalty0 209--237, 2007.
+
+\bibitem[Merton(1976)]{merton1976option}
+Robert~C Merton.
+\newblock Option pricing when underlying stock returns are discontinuous.
+\newblock \emph{Journal of financial economics}, 3\penalty0 (1-2):\penalty0 125--144, 1976.
+
+\bibitem[Saad(1993)]{saad1993flexible}
+Youcef Saad.
+\newblock A flexible inner-outer preconditioned gmres algorithm.
+\newblock \emph{SIAM Journal on Scientific Computing}, 14\penalty0 (2):\penalty0 461--469, 1993.
+
+\bibitem[Saad \& Schultz(1986)Saad and Schultz]{saad1986gmres}
+Youcef Saad and Martin~H Schultz.
+\newblock Gmres: A generalized minimal residual algorithm for solving nonsymmetric linear systems.
+\newblock \emph{SIAM Journal on Scientific and Statistical Computing}, 7\penalty0 (3):\penalty0 856--869, 1986.
+
+\bibitem[Saad(2003)]{saad2003iterative}
+Yousef Saad.
+\newblock \emph{Iterative Methods for Sparse Linear Systems}.
+\newblock SIAM, 2003.
+
+\bibitem[Schulman et~al.(2017)Schulman, Wolski, Dhariwal, Radford, and Klimov]{schulman2017proximal}
+John Schulman, Filip Wolski, Prafulla Dhariwal, Alec Radford, and Oleg Klimov.
+\newblock Proximal policy optimization algorithms.
+\newblock \emph{arXiv preprint arXiv:1707.06347}, 2017.
+
+\bibitem[Soleymani \& Akg{\"u}l(2019)Soleymani and Akg{\"u}l]{soleymani2019improved}
+Fazlollah Soleymani and Ali Akg{\"u}l.
+\newblock Improved numerical solution of multi-asset option pricing problem: A localized rbf-fd approach.
+\newblock \emph{Chaos, Solitons \& Fractals}, 119:\penalty0 298--309, 2019.
+
+\bibitem[Trefethen \& III(2022)Trefethen and III]{Trefethen2022numerical}
+L.~N. Trefethen and David~Bau III.
+\newblock \emph{Numerical Linear Algebra}.
+\newblock SIAM, 2022.
+
+\bibitem[Zhao et~al.(2007)Zhao, Davison, and Corless]{zhao2007compact}
+Jichao Zhao, Matt Davison, and Robert~M Corless.
+\newblock Compact finite difference method for american option pricing.
+\newblock \emph{Journal of Computational and Applied Mathematics}, 206\penalty0 (1):\penalty0 306--321, 2007.
+
+\end{thebibliography}
